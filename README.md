@@ -5,8 +5,8 @@
 I build **mobile games for Android and iOS in Unity and C#**, from the first prototype to launch on Google Play.
 I've worked on simulation, tycoon, puzzle, arcade and horror games, covering gameplay programming, UI/UX, ads, Firebase and optimization.
 
-🌐 **Portfolio:** [meesumraza-gamedev.github.io](https://meesumraza-gamedev.github.io/)
-💼 **Open to:** freelance Unity projects, contract work and full-time game developer roles
+- 🌐 **Portfolio:** [meesumraza-gamedev.github.io](https://meesumraza-gamedev.github.io/)
+- 💼 **Open to:** freelance Unity projects, contract work and full-time game developer roles
 
 ---
 
@@ -24,9 +24,9 @@ I've worked on simulation, tycoon, puzzle, arcade and horror games, covering gam
 
 ### 🛠️ Skills
 
-**Engine & language:** Unity · C#
-**Game dev:** Gameplay programming · Game design · Level design · UI/UX
-**Mobile:** Android · iOS · Ads (rewarded, interstitial, banner) · Firebase Analytics & Remote Config · Performance optimization
+- **Engine & language:** Unity · C#
+- **Game dev:** Gameplay programming · Game design · Level design · UI/UX
+- **Mobile:** Android · iOS · Ads (rewarded, interstitial, banner) · Firebase Analytics & Remote Config · Performance optimization
 
 ---
 
